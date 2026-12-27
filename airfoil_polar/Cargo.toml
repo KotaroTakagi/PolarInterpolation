@@ -1,0 +1,11 @@
+[package]
+name = "airfoil_polar"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[features]
+default = ["f32"]
+f32 = []
+f64 = []
